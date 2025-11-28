@@ -1,6 +1,9 @@
 {
-  "name": "@jmandel/ehr-mcp",
+  "name": "@iflow-mcp/health-record-mcp",
   "version": "0.4.0",
+  "bin": {
+    "health-record-mcp": "src/cli.ts"
+  },
   "description": "MCP server using SMART on FHIR (Public Client) via Bun to search/query patient EHR data.",
   "license": "MIT",
   "type": "module",

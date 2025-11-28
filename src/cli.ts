@@ -1,3 +1,4 @@
+#!/usr/bin/env bun
 import { Command } from 'commander';
 import { Database } from 'bun:sqlite';
 import fs from 'fs/promises';
